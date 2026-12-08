@@ -1,4 +1,4 @@
-<img src="https://open-ipma.github.io/icons/icon.svg" alt="" width="72" align="right">
+<img src="https://open-ipma.github.io/icons/icon.svg" alt="" width="40" align="right">
 
 # Open IPMA
 
